@@ -1,0 +1,13 @@
+print('meu primeiro primeiro progama')
+variavel1=int(input('informe o primeiro numero'))
+variavel2=int(input('informe o segundo numero'))
+variavel3=int(input('informe o terceiro numero'))
+variavel4=int(input('informe o quarto numero numero'))
+soma=variavel1+variavel2+variavel3+variavel4
+menos=variavel1-variavel2-variavel3-variavel4
+dividir=variavel1/variavel1-variavel2/variavel3/variavel4
+veses=variavel1*variavel2*variavel3*variavel4
+print(f'a soma é {soma}')
+print(f'a subitração é {menos}')
+print(f'a divisão é {dividir}')
+print(f'a mutiplicação é {veses}')
